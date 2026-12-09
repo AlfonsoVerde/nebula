@@ -96,3 +96,17 @@ Sources/Nebula/
 ```
 
 Per aggiungere un formato: aggiungi una voce in `ConversionCatalog.options(for:)` e gestisci il suo `tag` nel convertitore giusto. La scorciatoia di default è in `Shortcut.default` (`HotKey.swift`).
+
+## Windows
+
+Scarica **NebulaSetup.exe** dalla release `latest` e avvialo: si installa per il tuo utente, senza permessi di amministratore. Windows SmartScreen mostrerà un avviso perché l'installer non è firmato: *Ulteriori informazioni → Esegui comunque*.
+
+| Mac | Windows |
+|---|---|
+| ⌥ tenuto premuto | Alt sinistro (o Ctrl destro, dalle impostazioni) |
+| ⌥Spazio · Pulsar | Alt+Spazio (solo in Esplora file) |
+| ⌥⌫ · Buco nero | Alt+Backspace (solo in Esplora file) |
+| ⌥⌘V · Eco | Ctrl+Alt+V |
+| ⌘Z | Ctrl+Z (per 10 s dopo un'azione di Nebula) |
+
+Nebula vive nell'area di notifica (icona vicino all'orologio). Per WebM, MKV e OGG serve FFmpeg: `winget install ffmpeg`.
