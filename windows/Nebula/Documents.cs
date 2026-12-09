@@ -60,7 +60,7 @@ namespace Nebula
             string output = OutputPath.Make(src, t.Ext);
             if (kind == FileKind.Markdown && (t.Ext == "html" || t.Ext == "pdf"))
             {
-                string html = HtmlPage(Markdig.Markdown.ToHtml(ReadText(src), new Markdig.MarkdownPipelineBuilder().UseAdvancedExtensions().Build()),
+                string html = HtmlPage(Markdig.Markdown.ToHtml(ReadText(src), Markdig.MarkdownExtensions.UseAdvancedExtensions(new Markdig.MarkdownPipelineBuilder()).Build()),
                                        Path.GetFileNameWithoutExtension(src));
                 if (t.Ext == "html") await File.WriteAllTextAsync(output, html, new UTF8Encoding(false));
                 else await HtmlPdf.Print(html, output);
