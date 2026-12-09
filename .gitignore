@@ -5,3 +5,7 @@ Resources/markitdown/
 dist/
 mid_entry.py
 *.spec
+windows/Nebula/bin/
+windows/Nebula/obj/
+windows/Nebula/models/
+windows/Nebula/markitdown/
