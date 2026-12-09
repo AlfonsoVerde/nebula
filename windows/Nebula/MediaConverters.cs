@@ -223,7 +223,7 @@ namespace Nebula
             return (comp, clip.OriginalDuration, Math.Max(2, (int)(w * scale)), Math.Max(2, (int)(h * scale)));
         }
 
-        static MagickImage FromImageStream(ImageStream s)
+        static MagickImage FromImageStream(Windows.Graphics.Imaging.ImageStream s)
         {
             using var stream = s.AsStreamForRead();
             return new MagickImage(stream);
